@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nasreen Portfolio</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">Nasreen</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link text-white" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<!-- Hero Section -->
+<div id="home" class="container-fluid py-5 mt-5">
+  <div class="row align-items-center text-center text-md-start">
+    
+    <!-- Image -->
+    <div class="col-md-6 mb-4 mb-md-0 d-flex justify-content-center">
+      <img src="photo.png.jpg"
+           class="img-fluid rounded-circle shadow" style="max-width: 300px;" alt="Profile Picture">
+    </div>
+    
+    <!-- Content -->
+    <div class=" content col-md-6">
+      <h1>Hey I'm <span>Nasreen</span></h1>
+        <p >
+             I'm a <span>developer</span>
+        </p>
+
+      <!-- Social Links -->
+      <div class="social-links my-3">
+        <a href="#"><i class="fa-brands fa-github"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+      </div>
+
+      <!-- Button -->
+      <button class="btn btn-danger px-4 py-2 fw-bold">Download CV</button>
+    </div>
+
+  </div>
+</div>
+
+<section id="about" class="about-section py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      
+      <!-- Profile Image -->
+      <div class="col-md-5 text-center">
+        <img src="develop.jpg" alt="Nasreen" class="img-fluid rounded-circle shadow">
+      </div>
+      
+      <!-- About Text -->
+      <div class="col-md-7">
+        <h2 class="mb-3">About Me</h2>
+        <p class="about-text">
+          Hi, I’m Nasreen, a passionate <strong>web developer</strong> dedicated to crafting clean, responsive, 
+          and user-friendly websites. I enjoy blending creativity with functionality to bring ideas to life.
+        </p>
+        <p>
+          With experience in HTML, CSS, JavaScript, and Bootstrap, I focus on building 
+          professional and visually appealing digital experiences.
+        </p>
+        <a href="#contact" class="btn btn-primary mt-3">Get In Touch</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="skills-section py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">My Skills</h2>
+    <p class="text-center mb-5">
+      Here are some of the technologies and tools I work with.
+    </p>
+
+    <div class="row ">
+      <!-- Skill 1 -->
+      <div class="col-6 col-md-3 mb-4">
+        <div class="skill-box">
+          <i class="fab fa-html5"></i>
+          <h5>HTML5</h5>
+        </div>
+      </div>
+
+      <!-- Skill 2 -->
+      <div class="col-6 col-md-3 mb-4">
+        <div class="skill-box">
+          <i class="fab fa-css3-alt"></i>
+          <h5>CSS3</h5>
+        </div>
+      </div>
+
+      <!-- Skill 3 -->
+      <div class="col-6 col-md-3 mb-4">
+        <div class="skill-box">
+          <i class="fab fa-js"></i>
+          <h5>JavaScript</h5>
+        </div>
+      </div>
+
+      <!-- Skill 4 -->
+      <div class="col-6 col-md-3 mb-4">
+        <div class="skill-box">
+          <i class="fab fa-bootstrap"></i>
+          <h5>Bootstrap</h5>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="projects-section py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">My Projects</h2>
+    <p class="text-center mb-5">
+      Here are some of my recent works and experiments.
+    </p>
+
+    <div class="row g-4">
+      <!-- Project 1 -->
+      <div class="col-md-4">
+        <div class="card project-card h-100">
+          <img src="coffeewebsite.png.png" class="card-img-top" alt="Project 1">
+          <div class="card-body">
+            <h5 class="card-title">Coffee Shop Website</h5>
+            <p class="card-text">A fully responsive coffee shop landing page built with HTML, CSS, and Bootstrap.</p>
+          </div>
+          <div class="card-footer text-center">
+            <a href="#" class="btn btn-danger btn-sm">View Project</a>
+            <a href="#" class="btn btn-outline-dark btn-sm">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="col-md-4">
+        <div class="card project-card h-100">
+          <img src="portfoliophoto.png.png" class="card-img-top" alt="Project 2">
+          <div class="card-body">
+            <h5 class="card-title">Portfolio Website</h5>
+            <p class="card-text">My personal portfolio site showcasing my skills, projects, and contact information.</p>
+          </div>
+          <div class="card-footer text-center">
+            <a href="#" class="btn btn-danger btn-sm">View Project</a>
+            <a href="#" class="btn btn-outline-dark btn-sm">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="py-5 ">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-4">Contact Me</h2>
+    <p class="text-center mb-5">
+      I'd love to hear from you! Fill out the form below or reach me via social media.
+    </p>
+
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+        <form>
+          <!-- Name -->
+          <div class="mb-3">
+            <label for="name" class="form-label">Your Name</label>
+            <input type="text" class="form-control" id="name" placeholder="Enter your name" required>
+          </div>
+
+          <!-- Email -->
+          <div class="mb-3">
+            <label for="email" class="form-label">Your Email</label>
+            <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+          </div>
+
+          <!-- Message -->
+          <div class="mb-3">
+            <label for="message" class="form-label">Your Message</label>
+            <textarea class="form-control" id="message" rows="5" placeholder="Write your message..." required></textarea>
+          </div>
+
+          <!-- Button -->
+          <div class="text-center">
+            <button type="submit" class="btn btn-danger px-4 py-2 fw-bold">Send Message</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Footer -->
+<footer class="bg-dark text-white pt-5 pb-3" id="contact">
+  <div class="container-fluid">
+    <div class="row g-4">
+
+      <!-- Contact Details -->
+      <div class="col-lg-4 col-md-6">
+        <h5 class="fw-bold">Contact Me</h5>
+        <p><i class="fa-solid fa-envelope me-2"></i>
+          <a href="mailto:nasreenvfathima@gmail.com" class="text-white text-decoration-none">
+            nasreenvfathima@gmail.com
+          </a>
+        </p>
+        <p><i class="fa-solid fa-phone me-2"></i> 8086211538</p>
+        <p><i class="fa-solid fa-location-dot me-2"></i> kerala, India</p>
+      </div>
+
+      <!-- Social Links -->
+      <div class="col-lg-4 col-md-6">
+        <h5 class="fw-bold">Follow Me</h5>
+        <div class="d-flex gap-3">
+          <a href="#" class="text-white fs-4"><i class="fab fa-github"></i></a>
+          <a href="#" class="text-white fs-4"><i class="fab fa-linkedin"></i></a>
+          <a href="#" class="text-white fs-4"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="text-white fs-4"><i class="fab fa-facebook"></i></a>
+        </div>
+      </div>
+
+      <!-- About -->
+      <div class="col-lg-4 col-md-12">
+        <h5 class="fw-bold">About</h5>
+        <p class="paragraph">
+          I'm Nasreen, a passionate web developer creating responsive and 
+          visually appealing websites. Let's work together to bring your 
+          ideas to life.
+        </p>
+      </div>
+
+    </div>
+
+    <hr class="border-light mt-4">
+    <p class=" paragraph text-center mb-0">&copy; 2025 Nasreen. All rights reserved.</p>
+  </div>
+</footer>
+
+
+
+
+
+</body>
+</html>
